@@ -1,10 +1,10 @@
 {
   "leetcode": {
     "easy": 81,
-    "medium": 34,
+    "medium": 35,
     "hard": 1,
     "unknown": 57,
-    "solved": 173,
+    "solved": 174,
     "shas": {
       "README.md": {
         "": "0b969f2400502631974129ed448e096e250b5882"
@@ -306,7 +306,7 @@
         "difficulty": "easy"
       },
       "1295-find-numbers-with-even-number-of-digits": {
-        "1295-find-numbers-with-even-number-of-digits.cpp": "45014c4e567b0341ed495431ac808d99f99bfb16",
+        "1295-find-numbers-with-even-number-of-digits.cpp": "400573af27a4632848eb68a80c43c39774bda15c",
         "README.md": "6a076a1a4d1531ae4614e76b18e6c374d29e038f",
         "difficulty": "easy"
       },
@@ -841,6 +841,11 @@
         "4111-count-consistent-subarrays-i.cpp": "d5ca5898ee826c00a72ff4172043770d429de092",
         "README.md": "492e9aac0086d39dbf07225db4b0a77133f00c44",
         "difficulty": "easy"
+      },
+      "4126-count-valid-k-distance-strings": {
+        "4126-count-valid-k-distance-strings.cpp": "ced63286b829b7d8c3e3ecd326ea62d43b3f18d8",
+        "README.md": "b17340df434e056ab61ff3c4c2a12258d5c755d2",
+        "difficulty": "medium"
       },
       "4341-maximum-valid-pair-sum": {
         "README.md": "c894925a0e3d215ffaa75a4fa63257c8935941d6",
