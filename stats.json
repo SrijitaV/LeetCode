@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 81,
-    "medium": 36,
+    "medium": 37,
     "hard": 1,
     "unknown": 57,
-    "solved": 175,
+    "solved": 176,
     "shas": {
       "README.md": {
-        "": "d1bd7f841ef335bac57533bf92c9313e1f597603"
+        "": "e5bb02f38428a35d4892450fb2675fb345a75070"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -294,6 +294,11 @@
         "README.md": "3c5359a72dc42207f3651633eb3726724dff817d",
         "pascals-triangle.cpp": "fbbeedf9a222986c16dceeb5662d895c504fbd1c",
         "difficulty": "unknown"
+      },
+      "1201-ugly-number-iii": {
+        "1201-ugly-number-iii.cpp": "066e7a09c1b67ba506f681ef8d973ecfb4f1527b",
+        "README.md": "395eb8da297d06c4517a9f5ce705691de8e719d9",
+        "difficulty": "medium"
       },
       "1205-defanging-an-ip-address": {
         "README.md": "7145744604d5cfe533ff134db0e02ee1c23164d6",
