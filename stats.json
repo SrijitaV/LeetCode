@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 81,
+    "easy": 82,
     "medium": 37,
     "hard": 1,
     "unknown": 57,
-    "solved": 176,
+    "solved": 177,
     "shas": {
       "README.md": {
-        "": "e5bb02f38428a35d4892450fb2675fb345a75070"
+        "": "a897c4f2b204f4502987bfd236af400dbebbf9d2"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -296,7 +296,7 @@
         "difficulty": "unknown"
       },
       "1201-ugly-number-iii": {
-        "1201-ugly-number-iii.cpp": "066e7a09c1b67ba506f681ef8d973ecfb4f1527b",
+        "1201-ugly-number-iii.cpp": "f2f4a288820b8f7aaaf2799839d8f69c989cb97a",
         "README.md": "395eb8da297d06c4517a9f5ce705691de8e719d9",
         "difficulty": "medium"
       },
@@ -738,6 +738,11 @@
       "3736-minimum-moves-to-equal-array-elements-iii": {
         "3736-minimum-moves-to-equal-array-elements-iii.cpp": "d117f31eeb56856e5fc248443d4d56a48b566d2c",
         "README.md": "cfbb5e2b328f1553350d06387a97419bfc497750",
+        "difficulty": "easy"
+      },
+      "3754-concatenate-non-zero-digits-and-multiply-by-sum-i": {
+        "3754-concatenate-non-zero-digits-and-multiply-by-sum-i.cpp": "fcf121058ac5a980bbff316cc162a34c0e4858eb",
+        "README.md": "90c0d9f68747015eecde6d68a05beaaae0bd6bdb",
         "difficulty": "easy"
       },
       "3789-minimum-cost-to-acquire-required-items": {
