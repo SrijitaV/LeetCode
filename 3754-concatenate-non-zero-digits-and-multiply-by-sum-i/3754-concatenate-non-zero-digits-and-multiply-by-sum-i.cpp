@@ -1,6 +1,19 @@
 class Solution {
 public:
     long long sumAndMultiply(int n) {
+
+        // Intuition:
+        // - Convert the given integer n into a string using to_string() so that
+        // we can traverse each digit individually.
+        // - Iterate through the string and check whether the current character
+        // is a non-zero digit.
+        // - If the digit is non-zero:
+        //     - Append it to ans by multiplying ans by 10 and adding the
+        //     current digit.
+        //     - Add the current digit to sum.
+        // - After traversing all the digits, multiply ans by sum and return the
+        // result.
+
         long long ans = 0;
         int sum = 0;
 
@@ -24,5 +37,14 @@ public:
         ans = ans * sum;
 
         return ans;
+
+        // Time Complexity: O(log n)
+        // - Converting an integer into a string takes O(log n).
+        // - Traversing the string also takes O(log n), where log n represents
+        // the number of digits in n.
+
+        // Space Complexity: O(log n)
+        // - We store the integer as a string, which requires O(log n)
+        // additional space.
     }
 };
