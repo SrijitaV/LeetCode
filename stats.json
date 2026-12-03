@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 82,
+    "easy": 83,
     "medium": 37,
     "hard": 1,
     "unknown": 57,
-    "solved": 177,
+    "solved": 178,
     "shas": {
       "README.md": {
-        "": "a897c4f2b204f4502987bfd236af400dbebbf9d2"
+        "": "4d5b38ed703f94ea7f17ad6a4ad6c3d42cc9ed25"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -233,6 +233,11 @@
         "0877-stone-game.cpp": "a219ef67e05b7817350247602a4b4cecba5df917",
         "README.md": "2e5684d4cbda764659852a822c65e7449d76a875",
         "difficulty": "medium"
+      },
+      "0905-sort-array-by-parity": {
+        "0905-sort-array-by-parity.cpp": "2f9d92f9e6bbdd9c5c16bf08cde11a9882179ed4",
+        "README.md": "26c322e0eb58aff48baaa6278f469bb7c6a2c150",
+        "difficulty": "easy"
       },
       "0921-minimum-add-to-make-parentheses-valid": {
         "0921-minimum-add-to-make-parentheses-valid.cpp": "4c17029c79e36f638f82ba53d0183955cc126b2d",
@@ -741,7 +746,7 @@
         "difficulty": "easy"
       },
       "3754-concatenate-non-zero-digits-and-multiply-by-sum-i": {
-        "3754-concatenate-non-zero-digits-and-multiply-by-sum-i.cpp": "fcf121058ac5a980bbff316cc162a34c0e4858eb",
+        "3754-concatenate-non-zero-digits-and-multiply-by-sum-i.cpp": "972188d4821292388f9d90d06bf9cb147dba990f",
         "README.md": "90c0d9f68747015eecde6d68a05beaaae0bd6bdb",
         "difficulty": "easy"
       },
