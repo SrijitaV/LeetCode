@@ -41,9 +41,27 @@ public:
         // - In the worst case, we might check every index.
         // - Each comparison takes O(1) time.
         // - Therefore, the time complexity is O(n).
-        
+
         // Space Complexity: O(1)
         // - We only use two integer variables, i and n.
         // - No additional data structure is used.
+
+        // -------------------------------------------------------------------------------
+
+        // --------------------- actual two pointer idea ---------------------
+
+        // int left = 0;
+        // int right = s.length() - 1;
+
+        // while (left <= right) {
+        //     if (s[left] == s[right]) {
+        //         return left;
+        //     }
+
+        //     left++;
+        //     right--;
+        // }
+
+        // return -1;
     }
 };
