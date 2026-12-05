@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 84,
-    "medium": 37,
+    "medium": 38,
     "hard": 1,
     "unknown": 57,
-    "solved": 179,
+    "solved": 180,
     "shas": {
       "README.md": {
-        "": "3dbed27d525416e3bfc9d165aad405d6ad67222f"
+        "": "de18afe60635782f9ae441f037975955c1767385"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -710,6 +710,11 @@
         "README.md": "c93abbb41d486569cd27d77136f69e20d355b8a6",
         "difficulty": "medium"
       },
+      "3561-resulting-string-after-adjacent-removals": {
+        "3561-resulting-string-after-adjacent-removals.cpp": "a3c05091c360deba5d9a54a4491355f1aa74df82",
+        "README.md": "ab43c86177f4a33126c186aafe883570f621bc8c",
+        "difficulty": "medium"
+      },
       "3622-check-divisibility-by-digit-sum-and-product": {
         "3622-check-divisibility-by-digit-sum-and-product.cpp": "d060b61fbbc145b0f99ca3309d837cc48552d6d5",
         "README.md": "7aaeaf18f7fac04e506b8a50342b3d3ca0066145",
@@ -787,7 +792,7 @@
         "difficulty": "easy"
       },
       "3884-first-matching-character-from-both-ends": {
-        "3884-first-matching-character-from-both-ends.cpp": "2367483246c45af99504c688fa9e714101b2c549",
+        "3884-first-matching-character-from-both-ends.cpp": "de117212df7ee6efd09ca79d05aa3b40cce9cc0e",
         "README.md": "9e9a785ad9fb301a9eda5894c3851aabab29db15",
         "difficulty": "easy"
       },
