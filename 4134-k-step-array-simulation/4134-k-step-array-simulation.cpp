@@ -60,5 +60,26 @@ public:
 
         // Return the array after exactly k steps
         return nums;
+
+        // COMPLEXITY ANALYSIS:
+
+        // Let:
+        // n = size of the array
+        // k = number of simulation steps
+
+        // Time Complexity: O(k * n)
+
+        // - Outer loop runs k times.
+        // - Inner loop traverses all n elements.
+        // - Each element takes constant time, O(1), to check and update.
+
+        // Therefore, total time complexity = O(k * n).
+
+        // Space Complexity: O(n)
+
+        // - We create an additional updated array of size n in every step.
+        // - No other data structure proportional to input size is used.
+
+        // Therefore, auxiliary space complexity = O(n).
     }
 };
