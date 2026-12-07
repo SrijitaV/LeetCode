@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 85,
-    "medium": 38,
+    "medium": 39,
     "hard": 1,
     "unknown": 57,
-    "solved": 181,
+    "solved": 182,
     "shas": {
       "README.md": {
-        "": "de18afe60635782f9ae441f037975955c1767385"
+        "": "228fe2bf3a1b4c5b46eb6608351d34f91b732d98"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -484,6 +484,11 @@
         "README.md": "ccd742fe03d833f6e529d27f0eccacefef2ca555",
         "concatenation-of-array.cpp": "1a1a630ca4e9f216fe1ac3ab269ba5f7d430fea0",
         "difficulty": "unknown"
+      },
+      "2086-minimum-number-of-food-buckets-to-feed-the-hamsters": {
+        "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp": "30b4b4e28bfb74e6802575a7835c72793af3a074",
+        "README.md": "c0ed3859eb67dfe179c61c44d35436ecd73841b5",
+        "difficulty": "medium"
       },
       "2089-find-target-indices-after-sorting-array": {
         "2089-find-target-indices-after-sorting-array.cpp": "834d5569b943ba2e07259e03f3ffc63e9e346424",
