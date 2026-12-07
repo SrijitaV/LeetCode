@@ -1,10 +1,10 @@
 {
   "leetcode": {
-    "easy": 84,
+    "easy": 85,
     "medium": 38,
     "hard": 1,
     "unknown": 57,
-    "solved": 180,
+    "solved": 181,
     "shas": {
       "README.md": {
         "": "de18afe60635782f9ae441f037975955c1767385"
@@ -711,7 +711,7 @@
         "difficulty": "medium"
       },
       "3561-resulting-string-after-adjacent-removals": {
-        "3561-resulting-string-after-adjacent-removals.cpp": "a3c05091c360deba5d9a54a4491355f1aa74df82",
+        "3561-resulting-string-after-adjacent-removals.cpp": "e3155feb09e0666eb5e527f5a8ab23a6e537440d",
         "README.md": "ab43c86177f4a33126c186aafe883570f621bc8c",
         "difficulty": "medium"
       },
@@ -876,6 +876,11 @@
         "4126-count-valid-k-distance-strings.cpp": "ced63286b829b7d8c3e3ecd326ea62d43b3f18d8",
         "README.md": "b17340df434e056ab61ff3c4c2a12258d5c755d2",
         "difficulty": "medium"
+      },
+      "4134-k-step-array-simulation": {
+        "4134-k-step-array-simulation.cpp": "2c14774388a94b0caff512983ae37a5bf5dae18e",
+        "README.md": "e66622b9a219aeb481c019bbecc688d119de0c0a",
+        "difficulty": "easy"
       },
       "4341-maximum-valid-pair-sum": {
         "README.md": "c894925a0e3d215ffaa75a4fa63257c8935941d6",
