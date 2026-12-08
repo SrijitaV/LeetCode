@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 85,
-    "medium": 39,
+    "medium": 40,
     "hard": 1,
     "unknown": 57,
-    "solved": 182,
+    "solved": 183,
     "shas": {
       "README.md": {
-        "": "228fe2bf3a1b4c5b46eb6608351d34f91b732d98"
+        "": "dfb1ad00f901ead24ea645782ec2d795ee752485"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -519,6 +519,11 @@
         "2243-calculate-digit-sum-of-a-string.cpp": "82c445da047ce166a1e2c45522a0fddff5e3a492",
         "README.md": "3cea2e6a3cb23a8d829073eedcd438a17ebc271b",
         "difficulty": "easy"
+      },
+      "2256-minimum-average-difference": {
+        "2256-minimum-average-difference.cpp": "e411f1cbb5f5d6f2e1e7cd55e259d23a30433179",
+        "README.md": "37f26fc361ad369790cd64ddf7bf3f4efb0e6180",
+        "difficulty": "medium"
       },
       "229-majority-element-ii": {
         "README.md": "6a7fb39ed2e41d4f44fae02f72007260c5733351",
