@@ -2,12 +2,12 @@
   "leetcode": {
     "easy": 85,
     "medium": 40,
-    "hard": 1,
+    "hard": 2,
     "unknown": 57,
-    "solved": 183,
+    "solved": 184,
     "shas": {
       "README.md": {
-        "": "dfb1ad00f901ead24ea645782ec2d795ee752485"
+        "": "0eda7fc2abb33e114f286bac373be7597dda4f2c"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -529,6 +529,11 @@
         "README.md": "6a7fb39ed2e41d4f44fae02f72007260c5733351",
         "majority-element-ii.cpp": "45fc213d7c4fac85541c28afb5040607f2355c26",
         "difficulty": "unknown"
+      },
+      "2301-match-substring-after-replacement": {
+        "2301-match-substring-after-replacement.cpp": "58beab268abc434522eebc73800925e771a98f31",
+        "README.md": "fb7842d816f5e52448a485fea6e51e729ea47e22",
+        "difficulty": "hard"
       },
       "231-power-of-two": {
         "README.md": "4174a8a5e3f9dbc56fba1edac03e148ed490feab",
