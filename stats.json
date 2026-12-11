@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 85,
-    "medium": 41,
+    "medium": 42,
     "hard": 2,
     "unknown": 57,
-    "solved": 185,
+    "solved": 186,
     "shas": {
       "README.md": {
-        "": "97ea1244c9bfedb46783a1197fa04a7bbecc26f2"
+        "": "5f99e0ab2b74cd0fb471ba22bdb1321918eca571"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -835,6 +835,11 @@
         "3963-create-grid-with-exactly-one-path.cpp": "64ecd6e98c6c54b4514c0f32043ee04a113c2c30",
         "README.md": "a7d22ce8cb5b5c60df30bdf74cd727c380805152",
         "difficulty": "easy"
+      },
+      "3983-subsequence-after-one-replacement": {
+        "3983-subsequence-after-one-replacement.cpp": "8c371db286e19d0cb76af6558a52d32a22911a87",
+        "README.md": "ac224587b046a83172a1f9f2a236cf179a498b0d",
+        "difficulty": "medium"
       },
       "3995-gcd-of-odd-and-even-sums": {
         "README.md": "0e6c8b03f05600ae9081cd1a4c409b4466503a5b",
