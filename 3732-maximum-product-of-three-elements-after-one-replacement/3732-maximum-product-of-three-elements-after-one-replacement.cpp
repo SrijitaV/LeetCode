@@ -1,6 +1,8 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
+        // Approach - Greedy             
+
         // Intution :
 
         // We have to replace exactly one element with a value between -100000
