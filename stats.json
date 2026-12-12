@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 85,
-    "medium": 42,
+    "medium": 43,
     "hard": 2,
     "unknown": 57,
-    "solved": 186,
+    "solved": 187,
     "shas": {
       "README.md": {
-        "": "5f99e0ab2b74cd0fb471ba22bdb1321918eca571"
+        "": "e8ffc4fb40539bc111f0278aaf1bc7f49b7b3601"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -763,6 +763,11 @@
       "3727-maximum-alternating-sum-of-squares": {
         "3727-maximum-alternating-sum-of-squares.cpp": "a825cdd0219d8639b5dcb67ba6e98102cbf7ed36",
         "README.md": "0007d42a3c1739663daee48e2bef673954bfdf73",
+        "difficulty": "medium"
+      },
+      "3732-maximum-product-of-three-elements-after-one-replacement": {
+        "3732-maximum-product-of-three-elements-after-one-replacement.cpp": "477305815df02e349f570457571e4621518e83d5",
+        "README.md": "2772c685745b69069ee00232ef8f922e125a8850",
         "difficulty": "medium"
       },
       "3736-minimum-moves-to-equal-array-elements-iii": {
