@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 85,
-    "medium": 43,
+    "easy": 86,
+    "medium": 44,
     "hard": 2,
     "unknown": 57,
-    "solved": 187,
+    "solved": 189,
     "shas": {
       "README.md": {
-        "": "e8ffc4fb40539bc111f0278aaf1bc7f49b7b3601"
+        "": "35214d4d0218b2c7885494b06aabd0be8be6a956"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -449,6 +449,11 @@
         "README.md": "66b3165883079f717c77a472377d349ede2b9d30",
         "richest-customer-wealth.cpp": "ef495aabfdb1b8ced147767d7830b5c400879e8d",
         "difficulty": "unknown"
+      },
+      "1844-replace-all-digits-with-characters": {
+        "1844-replace-all-digits-with-characters.cpp": "61f5387423b292208e9e0b10a5de76a5adaa38fa",
+        "README.md": "46b9fac559a1d25dce736c76d02b603f2cd5b5ac",
+        "difficulty": "easy"
       },
       "189-rotate-array": {
         "README.md": "babbc91ba7ff9f07c7fe0cd57b49f003a6083d2f",
@@ -911,6 +916,11 @@
         "4134-k-step-array-simulation.cpp": "2c14774388a94b0caff512983ae37a5bf5dae18e",
         "README.md": "e66622b9a219aeb481c019bbecc688d119de0c0a",
         "difficulty": "easy"
+      },
+      "4140-count-pairs-with-equal-digit-sum-and-index-gap": {
+        "4140-count-pairs-with-equal-digit-sum-and-index-gap.cpp": "55d0055f860ddb33d92230a15bf58da85b9693e5",
+        "README.md": "f470283bb848cf16dbb3538b891533ec4c8587f6",
+        "difficulty": "medium"
       },
       "4341-maximum-valid-pair-sum": {
         "README.md": "c894925a0e3d215ffaa75a4fa63257c8935941d6",
