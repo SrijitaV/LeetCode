@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 86,
+    "easy": 87,
     "medium": 44,
     "hard": 2,
     "unknown": 57,
-    "solved": 189,
+    "solved": 190,
     "shas": {
       "README.md": {
-        "": "35214d4d0218b2c7885494b06aabd0be8be6a956"
+        "": "2d2185ddaa8a6ea0c643c8f677acf282db4bcb12"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -118,6 +118,11 @@
         "0223-rectangle-area.cpp": "2b134fcdc63c0042b3d02e7248bde0e1c08c3a57",
         "README.md": "794e766e123785e4e82db0e200882abaa7dacf52",
         "difficulty": "medium"
+      },
+      "0228-summary-ranges": {
+        "0228-summary-ranges.cpp": "2cd20aeb375b485bd3c741133b34242810870705",
+        "README.md": "3f4a0c8b9968088d39ca98a29a05d7d3937cf9e6",
+        "difficulty": "easy"
       },
       "0242-valid-anagram": {
         "0242-valid-anagram.cpp": "eaeef40d5eabd9c6b8b2a956939d7102a7b1b112",
