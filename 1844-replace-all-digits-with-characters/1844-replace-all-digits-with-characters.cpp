@@ -28,3 +28,19 @@ public:
         return s;
     }
 };
+
+// # Complexity
+
+// - Time complexity: $$O(n)$$
+
+//   - We are traversing only the odd indices of the string.
+//   - The loop runs approximately $$n/2$$ times.
+//   - Each call to the `shift()` function takes $$O(1)$$ time.
+
+//   Therefore, $$O(n/2) = O(n)$$.
+
+// - Space complexity: $$O(1)$$ — Auxiliary Space
+
+//   - We are modifying the string directly.
+//   - We are only using a few variables that occupy constant space.
+//   - No additional data structure is required.
