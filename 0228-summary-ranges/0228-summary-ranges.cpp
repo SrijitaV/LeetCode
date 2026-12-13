@@ -1,7 +1,13 @@
 class Solution {
 public:
     vector<string> summaryRanges(vector<int>& nums) {
-        
+
+        // Intuition yaad rakhne ke liye:
+
+        // start ko wahi rakho aur i ko aage badhate raho jab tak consecutive
+        // elements mil rahe hain. Jaise hi consecutive sequence break ho ya
+        // array khatam ho, range ko answer mein store karo aur start ko next
+        // index pe shift kar do.
 
         vector<string> ans; // Final ranges store karne ke liye
 
