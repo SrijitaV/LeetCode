@@ -1,5 +1,22 @@
 
 class Solution {
+
+    //   STEP-BY-STEP EXECUTION:
+    //   1. Initialize a frequency map `mp` to track how many times each digit
+    //   sum
+    //      has appeared among the *eligible* `i` indices.
+    //   2. Iterate `j` from `d` to `n - 1`. (We start at `d` because the
+    //   smallest
+    //      valid `j` that can have an `i` with `j - i >= d` is `j = d`, where
+    //      `i = 0`).
+    //   3. For the current `j`, the index `i = j - d` just became eligible.
+    //      Calculate its digit sum and add it to our frequency map `mp`.
+    //   4. Now, look at the current element `nums[j]`. How many eligible `i`'s
+    //   in our
+    //      map have the exact same digit sum as `nums[j]`?
+    //      This count is exactly `mp[digitSum(nums[j])]`. Add this to `ans`.
+    //   5. Repeat until the end of the array.
+
 public:
     // Function to calculate the sum of digits of a number
     int digitSum(int n) {
