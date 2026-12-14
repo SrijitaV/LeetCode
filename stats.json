@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 87,
-    "medium": 44,
+    "medium": 45,
     "hard": 2,
     "unknown": 57,
-    "solved": 190,
+    "solved": 191,
     "shas": {
       "README.md": {
-        "": "2d2185ddaa8a6ea0c643c8f677acf282db4bcb12"
+        "": "8d1f5409eececf0f97048c3f2c0a33ea62668b97"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -120,7 +120,7 @@
         "difficulty": "medium"
       },
       "0228-summary-ranges": {
-        "0228-summary-ranges.cpp": "2cd20aeb375b485bd3c741133b34242810870705",
+        "0228-summary-ranges.cpp": "51a899fa0b70df049726190146b99999ffc15f47",
         "README.md": "3f4a0c8b9968088d39ca98a29a05d7d3937cf9e6",
         "difficulty": "easy"
       },
@@ -579,6 +579,11 @@
         "2469-convert-the-temperature.cpp": "0a2a9234214761ea74199d1f51e4ffed0eebe82a",
         "README.md": "df59b83445438ee247c7368e3c2bdf2d3b30ce55",
         "difficulty": "easy"
+      },
+      "2483-minimum-penalty-for-a-shop": {
+        "2483-minimum-penalty-for-a-shop.cpp": "5fa1b73f671cc0b664c6d21e12a6517e4683af4e",
+        "README.md": "a4f7ad67b054e3689400f7e4c5fb8937f342ee23",
+        "difficulty": "medium"
       },
       "2485-find-the-pivot-integer": {
         "2485-find-the-pivot-integer.cpp": "9581be7d1f62da6780638b31c8253850080eb012",
