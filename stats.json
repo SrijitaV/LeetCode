@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 87,
-    "medium": 45,
+    "medium": 46,
     "hard": 2,
     "unknown": 57,
-    "solved": 191,
+    "solved": 192,
     "shas": {
       "README.md": {
-        "": "8d1f5409eececf0f97048c3f2c0a33ea62668b97"
+        "": "2c2785c5b6a2507ea74951e8b6a374db12f5880e"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -479,6 +479,11 @@
         "1991-find-the-middle-index-in-array.cpp": "911cf7759dc85f0e0ace3d210e297211a8871837",
         "README.md": "f11d6e5de48c156a3ec17a7bb150b3971b2f018a",
         "difficulty": "easy"
+      },
+      "1992-find-all-groups-of-farmland": {
+        "1992-find-all-groups-of-farmland.cpp": "aa1fc2885c6d256273aa59de2c19cb94fcaba05a",
+        "README.md": "e387b47232c62b0da4f8988a512a172c67d1571d",
+        "difficulty": "medium"
       },
       "2016-maximum-difference-between-increasing-elements": {
         "2016-maximum-difference-between-increasing-elements.cpp": "cc82a6d7a26b24cef2af86859a7aa3fa53304d0f",
