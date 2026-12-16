@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 87,
-    "medium": 46,
+    "medium": 47,
     "hard": 2,
     "unknown": 57,
-    "solved": 192,
+    "solved": 193,
     "shas": {
       "README.md": {
-        "": "2c2785c5b6a2507ea74951e8b6a374db12f5880e"
+        "": "eb5ca2cd6b703f34ddf00437f496bf71b22157bf"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -481,7 +481,7 @@
         "difficulty": "easy"
       },
       "1992-find-all-groups-of-farmland": {
-        "1992-find-all-groups-of-farmland.cpp": "aa1fc2885c6d256273aa59de2c19cb94fcaba05a",
+        "1992-find-all-groups-of-farmland.cpp": "7ce3dd915ee77fd445d7fe95564057fc4856cfd2",
         "README.md": "e387b47232c62b0da4f8988a512a172c67d1571d",
         "difficulty": "medium"
       },
@@ -794,6 +794,11 @@
         "3736-minimum-moves-to-equal-array-elements-iii.cpp": "d117f31eeb56856e5fc248443d4d56a48b566d2c",
         "README.md": "cfbb5e2b328f1553350d06387a97419bfc497750",
         "difficulty": "easy"
+      },
+      "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+        "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp": "f6510b3bd140bf06fd602abad6b86555837b1b7d",
+        "README.md": "7b4db5a6cf438a37cef07d583b2afe1de684ef9e",
+        "difficulty": "medium"
       },
       "3754-concatenate-non-zero-digits-and-multiply-by-sum-i": {
         "3754-concatenate-non-zero-digits-and-multiply-by-sum-i.cpp": "972188d4821292388f9d90d06bf9cb147dba990f",
