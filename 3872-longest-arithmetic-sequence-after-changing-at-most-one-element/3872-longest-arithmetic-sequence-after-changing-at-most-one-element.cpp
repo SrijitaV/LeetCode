@@ -21,72 +21,72 @@ public:
         // return the maximum possible length, ensuring it never exceeds the
         // original array size.
 
-        int n = nums.size();
+int n = nums.size();
 
-        // Step 1: Construct the difference array
-        vector<int> diff(n - 1);
+// Step 1: Consecutive elements ka difference store karenge
+vector<int> diff(n - 1);
 
-        for (int i = 0; i < n - 1; i++) {
-            diff[i] = nums[i + 1] - nums[i];
-        }
+for (int i = 0; i < n - 1; i++) {
+    diff[i] = nums[i + 1] - nums[i];
+}
 
-        // Step 2: Calculate left-to-right running lengths
-        vector<int> left(n - 1, 1);
+// Step 2: Left side se same difference kitni baar continue ho raha hai
+vector<int> left(n - 1, 1);
 
-        for (int i = 1; i < n - 1; i++) {
-            if (diff[i] == diff[i - 1]) {
-                left[i] = left[i - 1] + 1;
-            }
-        }
+for (int i = 1; i < n - 1; i++) {
+    if (diff[i] == diff[i - 1]) {
+        left[i] = left[i - 1] + 1;
+    }
+}
 
-        // Step 3: Calculate right-to-left running lengths
-        vector<int> right(n - 1, 1);
+// Step 3: Right side se same difference kitni baar continue ho raha hai
+vector<int> right(n - 1, 1);
 
-        for (int i = n - 3; i >= 0; i--) {
-            if (diff[i] == diff[i + 1]) {
-                right[i] = right[i + 1] + 1;
-            }
-        }
+for (int i = n - 3; i >= 0; i--) {
+    if (diff[i] == diff[i + 1]) {
+        right[i] = right[i + 1] + 1;
+    }
+}
 
-        // Step 4: Maximum length without replacement
-        int maxLength = 2;
+// Step 4: Bina kisi replacement ke maximum length find karenge
+int maxLength = 2;
 
-        for (int i = 0; i < n - 1; i++) {
-            maxLength = max(maxLength, left[i] + 1);
-        }
+for (int i = 0; i < n - 1; i++) {
+    maxLength = max(maxLength, left[i] + 1);
+}
 
-        // Step 5: Extend an existing sequence by one
-        maxLength = min(n, maxLength + 1);
+// Ek replacement use karke length ko 1 se increase kar sakte hain
+maxLength = min(n, maxLength + 1);
 
-        // Step 6: Iterate through internal replacement indices
-        for (int i = 1; i < n - 1; i++) {
+// Step 5: Har middle element ko replace karke check karenge
+for (int i = 1; i < n - 1; i++) {
 
-            // Step 7: Check integer replacement feasibility
-            if ((nums[i - 1] + nums[i + 1]) % 2 != 0) {
-                continue;
-            }
+    // Neighbours ka sum even hona chahiye taaki replacement integer aaye
+    if ((nums[i - 1] + nums[i + 1]) % 2 != 0) {
+        continue;
+    }
 
-            // Step 8: Calculate the new common difference
-            int d = (nums[i + 1] - nums[i - 1]) / 2;
+    // Dono neighbours ke according naya common difference calculate karenge
+    int d = (nums[i + 1] - nums[i - 1]) / 2;
 
-            // Middle element and its two neighbours
-            int currentLength = 3;
+    // Middle element aur uske dono neighbours ko include karenge
+    int currentLength = 3;
 
-            // Step 9: Check left compatibility
-            if (i >= 2 && diff[i - 2] == d) {
-                currentLength += left[i - 2];
-            }
+    // Agar left side ka difference same hai toh uski length bhi add karenge
+    if (i >= 2 && diff[i - 2] == d) {
+        currentLength += left[i - 2];
+    }
 
-            // Check right compatibility
-            if (i + 1 < n - 1 && diff[i + 1] == d) {
-                currentLength += right[i + 1];
-            }
+    // Agar right side ka difference same hai toh uski length bhi add karenge
+    if (i + 1 < n - 1 && diff[i + 1] == d) {
+        currentLength += right[i + 1];
+    }
 
-            // Step 10: Update maximum length
-            maxLength = max(maxLength, currentLength);
-        }
+    // Ab tak ki maximum length update karenge
+    maxLength = max(maxLength, currentLength);
+}
 
-        return maxLength;
+return maxLength;
 
         // -----------------------------------------------------------------------
 
