@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 87,
-    "medium": 47,
+    "medium": 48,
     "hard": 2,
     "unknown": 57,
-    "solved": 193,
+    "solved": 194,
     "shas": {
       "README.md": {
-        "": "eb5ca2cd6b703f34ddf00437f496bf71b22157bf"
+        "": "ec358c7ba2f9e92b01fe1f6535c6c76fbbd9365c"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -796,7 +796,7 @@
         "difficulty": "easy"
       },
       "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
-        "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp": "f6510b3bd140bf06fd602abad6b86555837b1b7d",
+        "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp": "46d68c3be8c9cbdd947f48baf09ca96d3e29ba42",
         "README.md": "7b4db5a6cf438a37cef07d583b2afe1de684ef9e",
         "difficulty": "medium"
       },
@@ -834,6 +834,11 @@
       "3871-count-commas-in-range-ii": {
         "3871-count-commas-in-range-ii.cpp": "11e9b241b1f793391967ebe670f00e4f227c7986",
         "README.md": "2692de31ea8c692546e4b49b245e26539f5ff852",
+        "difficulty": "medium"
+      },
+      "3872-longest-arithmetic-sequence-after-changing-at-most-one-element": {
+        "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp": "7f3b5e717240e58870d3c694d7ae0b8073f337e1",
+        "README.md": "b8231668b582ea9c2f4649ef2ae56741852be9fb",
         "difficulty": "medium"
       },
       "3875-construct-uniform-parity-array-i": {
