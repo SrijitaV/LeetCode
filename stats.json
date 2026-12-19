@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 87,
+    "easy": 88,
     "medium": 48,
     "hard": 2,
     "unknown": 57,
-    "solved": 194,
+    "solved": 195,
     "shas": {
       "README.md": {
-        "": "ec358c7ba2f9e92b01fe1f6535c6c76fbbd9365c"
+        "": "d4f8eda1b27e76996217a98af6f36177384b4493"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -475,6 +475,11 @@
         "README.md": "970f842c4d4c698c46e920e7a4be86fe3c2ca2e9",
         "difficulty": "medium"
       },
+      "1961-check-if-string-is-a-prefix-of-array": {
+        "1961-check-if-string-is-a-prefix-of-array.cpp": "a2d1c586d440cbfa47624d825afc5df78e8db1df",
+        "README.md": "e4fcf58355fc060d6177f3c106ffccfb2f2861a2",
+        "difficulty": "easy"
+      },
       "1991-find-the-middle-index-in-array": {
         "1991-find-the-middle-index-in-array.cpp": "911cf7759dc85f0e0ace3d210e297211a8871837",
         "README.md": "f11d6e5de48c156a3ec17a7bb150b3971b2f018a",
@@ -837,7 +842,7 @@
         "difficulty": "medium"
       },
       "3872-longest-arithmetic-sequence-after-changing-at-most-one-element": {
-        "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp": "7f3b5e717240e58870d3c694d7ae0b8073f337e1",
+        "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp": "7b693bbd1dbda15ae91bee2756f3309816fe45e2",
         "README.md": "b8231668b582ea9c2f4649ef2ae56741852be9fb",
         "difficulty": "medium"
       },
