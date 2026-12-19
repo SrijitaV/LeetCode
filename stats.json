@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 88,
+    "easy": 89,
     "medium": 48,
     "hard": 2,
     "unknown": 57,
-    "solved": 195,
+    "solved": 196,
     "shas": {
       "README.md": {
-        "": "d4f8eda1b27e76996217a98af6f36177384b4493"
+        "": "bb0f441a407be56a87fdf630856afad7d23979b9"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -476,7 +476,7 @@
         "difficulty": "medium"
       },
       "1961-check-if-string-is-a-prefix-of-array": {
-        "1961-check-if-string-is-a-prefix-of-array.cpp": "a2d1c586d440cbfa47624d825afc5df78e8db1df",
+        "1961-check-if-string-is-a-prefix-of-array.cpp": "d813d77d25e223648822ab2ab51c81b3ef6d57d8",
         "README.md": "e4fcf58355fc060d6177f3c106ffccfb2f2861a2",
         "difficulty": "easy"
       },
@@ -538,6 +538,11 @@
       "2243-calculate-digit-sum-of-a-string": {
         "2243-calculate-digit-sum-of-a-string.cpp": "82c445da047ce166a1e2c45522a0fddff5e3a492",
         "README.md": "3cea2e6a3cb23a8d829073eedcd438a17ebc271b",
+        "difficulty": "easy"
+      },
+      "2255-count-prefixes-of-a-given-string": {
+        "2255-count-prefixes-of-a-given-string.cpp": "f69d543ed4386fd1fc00024595e985f4bf00ca2b",
+        "README.md": "43f454a6c9ddfb941cefb5018eae5ac22cd39c67",
         "difficulty": "easy"
       },
       "2256-minimum-average-difference": {
