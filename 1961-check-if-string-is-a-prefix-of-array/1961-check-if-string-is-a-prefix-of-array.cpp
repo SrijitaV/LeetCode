@@ -7,18 +7,14 @@ public:
 
             temp_words = temp_words + words[i];
 
-            if (temp_words == s)
-        {
-            return true; 
-        }
+            if (temp_words == s) {
+                return true;
+            }
 
-        if (temp_words.size() > s.size())
-        {
-            return false;
+            // if (temp_words.size() > s.size()) {
+            //     return false;
+            // }
         }
-        }
-        
-        
 
         return false;
     }
