@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 89,
-    "medium": 48,
+    "medium": 49,
     "hard": 2,
     "unknown": 57,
-    "solved": 196,
+    "solved": 197,
     "shas": {
       "README.md": {
-        "": "bb0f441a407be56a87fdf630856afad7d23979b9"
+        "": "c9da0ea1972be92e343c760aec8b9ef11e63f77f"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -514,6 +514,11 @@
         "2089-find-target-indices-after-sorting-array.cpp": "834d5569b943ba2e07259e03f3ffc63e9e346424",
         "README.md": "e573c7ced57e233f73bf81d2c0e7482f3aa90d0c",
         "difficulty": "easy"
+      },
+      "2104-sum-of-subarray-ranges": {
+        "2104-sum-of-subarray-ranges.cpp": "86396fe2b4dd1551ee5a52ca1e511cedd9332139",
+        "README.md": "f55880e4c556720f98eb82c54a92b60f69ce7427",
+        "difficulty": "medium"
       },
       "2124-check-if-all-as-appears-before-all-bs": {
         "2124-check-if-all-as-appears-before-all-bs.cpp": "200b00c3dcd79340080d88c8f1387c2a316222c4",
