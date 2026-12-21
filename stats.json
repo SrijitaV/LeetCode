@@ -1,10 +1,10 @@
 {
   "leetcode": {
-    "easy": 90,
-    "medium": 50,
+    "easy": 91,
+    "medium": 51,
     "hard": 2,
     "unknown": 57,
-    "solved": 199,
+    "solved": 201,
     "shas": {
       "README.md": {
         "": "c9da0ea1972be92e343c760aec8b9ef11e63f77f"
@@ -476,7 +476,7 @@
         "difficulty": "medium"
       },
       "1961-check-if-string-is-a-prefix-of-array": {
-        "1961-check-if-string-is-a-prefix-of-array.cpp": "d813d77d25e223648822ab2ab51c81b3ef6d57d8",
+        "1961-check-if-string-is-a-prefix-of-array.cpp": "5b4ba71833b2eb1334c6c3227bbf64d831ad9116",
         "README.md": "e4fcf58355fc060d6177f3c106ffccfb2f2861a2",
         "difficulty": "easy"
       },
@@ -546,7 +546,7 @@
         "difficulty": "easy"
       },
       "2255-count-prefixes-of-a-given-string": {
-        "2255-count-prefixes-of-a-given-string.cpp": "f69d543ed4386fd1fc00024595e985f4bf00ca2b",
+        "2255-count-prefixes-of-a-given-string.cpp": "4580880b1ed22c0df43846da226b54a0ec664f32",
         "README.md": "43f454a6c9ddfb941cefb5018eae5ac22cd39c67",
         "difficulty": "easy"
       },
@@ -962,8 +962,18 @@
         "README.md": "f470283bb848cf16dbb3538b891533ec4c8587f6",
         "difficulty": "medium"
       },
+      "4144-sum-of-subarray-extremum-ratios-i": {
+        "4144-sum-of-subarray-extremum-ratios-i.cpp": "b6862283ef69143983ca451d5c8b465286ee1e62",
+        "README.md": "85d2639e9efd2eb1fb4a2a769d82505f11bb14c0",
+        "difficulty": "easy"
+      },
+      "4145-count-subarrays-with-exactly-two-equal-endpoints": {
+        "4145-count-subarrays-with-exactly-two-equal-endpoints.cpp": "9214e9dd8649f1bc894fa33468bcf50facc1abd9",
+        "README.md": "4242b6db166b6c498290a85b20440fff4ce94065",
+        "difficulty": "medium"
+      },
       "4148-total-character-score": {
-        "4148-total-character-score.cpp": "ff3312c3a8e818c9a0322d7f5c93d3cb7b14d803",
+        "4148-total-character-score.cpp": "1f09f6fbd75aa6ca902677bc1b8210d470046a47",
         "README.md": "8be77589c08ee64cb792a90c6238725fe6cc94de",
         "difficulty": "easy"
       },
