@@ -17,7 +17,8 @@ public:
             int mn = nums[i];
 
             // Inner loop subarray ka ending index decide karega
-            // j ko i se start karenge taaki single element subarray bhi include ho
+            // j ko i se start karenge taaki single element subarray bhi include
+            // ho
             for (int j = i; j < n; j++) {
 
                 // Current subarray ka maximum element update karenge
@@ -36,10 +37,11 @@ public:
         return ans;
 
         // Time Complexity: O(n^2)
-// Kyunki do nested loops ki help se saare possible subarrays traverse kar rahe hain.
+        // Kyunki do nested loops ki help se saare possible subarrays traverse
+        // kar rahe hain.
 
-// Space Complexity: O(1)
-// Kyunki hum sirf kuch extra variables use kar rahe hain,
-// koi extra array ya data structure use nahi kar rahe hain.
+        // Space Complexity: O(1)
+        // Kyunki hum sirf kuch extra variables use kar rahe hain,
+        // koi extra array ya data structure use nahi kar rahe hain.
     }
 };
