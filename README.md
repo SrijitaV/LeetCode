@@ -583,6 +583,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [2483-minimum-penalty-for-a-shop](https://github.com/SrijitaV/LeetCode/tree/main/2483-minimum-penalty-for-a-shop/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/SrijitaV/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SrijitaV/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/SrijitaV/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/SrijitaV/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -655,6 +656,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SrijitaV/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3046-split-the-array](https://github.com/SrijitaV/LeetCode/tree/main/3046-split-the-array/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/SrijitaV/LeetCode/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SrijitaV/LeetCode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -690,6 +692,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [2089-find-target-indices-after-sorting-array](https://github.com/SrijitaV/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SrijitaV/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/SrijitaV/LeetCode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SrijitaV/LeetCode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SrijitaV/LeetCode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrijitaV/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -714,6 +717,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [0594-longest-harmonious-subsequence](https://github.com/SrijitaV/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1051-height-checker](https://github.com/SrijitaV/LeetCode/tree/main/1051-height-checker/) | Easy |
 | [3046-split-the-array](https://github.com/SrijitaV/LeetCode/tree/main/3046-split-the-array/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -777,6 +781,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SrijitaV/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/SrijitaV/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SrijitaV/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/SrijitaV/LeetCode/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/SrijitaV/LeetCode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrijitaV/LeetCode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
