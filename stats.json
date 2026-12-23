@@ -2,12 +2,12 @@
   "leetcode": {
     "easy": 92,
     "medium": 51,
-    "hard": 2,
+    "hard": 3,
     "unknown": 57,
-    "solved": 202,
+    "solved": 203,
     "shas": {
       "README.md": {
-        "": "08acfecbfb47cb6ee0090a221548ab64a8db2dc6"
+        "": "0544ad3324d4a0ac2116143d6fd12f87badd1661"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -555,6 +555,11 @@
         "README.md": "37f26fc361ad369790cd64ddf7bf3f4efb0e6180",
         "difficulty": "medium"
       },
+      "2262-total-appeal-of-a-string": {
+        "2262-total-appeal-of-a-string.cpp": "0de47dfe32d3073e751ce394a5da7b76334981df",
+        "README.md": "7e6a6e7eb84a13492aae7275d53d1edc97959dac",
+        "difficulty": "hard"
+      },
       "229-majority-element-ii": {
         "README.md": "6a7fb39ed2e41d4f44fae02f72007260c5733351",
         "majority-element-ii.cpp": "45fc213d7c4fac85541c28afb5040607f2355c26",
@@ -756,7 +761,7 @@
         "difficulty": "unknown"
       },
       "3545-minimum-deletions-for-at-most-k-distinct-characters": {
-        "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp": "d4243a7359654c52813a8d18df3759efdf1423c5",
+        "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp": "b12b4932d5bab53c9a490762af87174256d04794",
         "README.md": "95e52602ea6ff31421946cbb75f68d2a153b3a73",
         "difficulty": "easy"
       },
