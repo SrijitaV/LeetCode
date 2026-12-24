@@ -25,6 +25,47 @@ public:
         // - No additional data structures or dynamically allocated memory are
         // required.
         // - Memory usage remains constant regardless of the input size.
+
+        // Why can this happen only with perfect squares?
+
+        // Let's generalise it mathematically.
+
+        // For any positive integer n, a factor pair satisfies:
+        //     a × b = n
+
+        // For a pair to contribute only one distinct divisor,
+        // both factors must be equal.
+        //     a = b
+
+        // Substituting this into the original equation:
+        //     a × a = n
+        //     a² = n
+        //     a = √n
+
+        // For 'a' to be a divisor, it must be an integer.
+        // And when is the square root of a positive integer
+        // also an integer?
+        // Only when that number is a perfect square.
+
+        // Therefore,
+        // NON-PERFECT SQUARE:
+        //     → Every divisor has a distinct partner.
+        //     → Even number of divisors.
+        //     → Even number of toggles.
+        //     → Bulb remains OFF.
+
+        // PERFECT SQUARE:
+        //     → One divisor pairs with itself (√n).
+        //     → Odd number of divisors.
+        //     → Odd number of toggles.
+        //     → Bulb remains ON.
+
+        // CONCLUSION:
+        // A positive integer has an odd number of positive
+        // divisors if and only if it is a perfect square.
+
+        // Hence, only bulbs at perfect square positions
+        // remain ON after all n rounds.
     }
 };
 
