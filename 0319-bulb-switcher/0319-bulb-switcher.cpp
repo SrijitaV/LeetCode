@@ -15,8 +15,9 @@ public:
         if (n == 0 || n == 1) {
             return n;
         }
+        return floor(sqrt(n));
         // find the largest perfect square less than or equal to n
-        int ans = sqrt(n);
-        return ans;
+        // int ans = find_num(n);
+        // return ans;
     }
 };
