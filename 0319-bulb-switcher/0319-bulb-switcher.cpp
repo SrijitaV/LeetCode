@@ -1,8 +1,30 @@
 class Solution {
 public:
     int bulbSwitch(int n) {
+
+        // Initially, all bulbs are off.
+        // A bulb at position i gets toggled whenever the round number is a
+        // divisor of i. Therefore, the total number of toggles equals the
+        // number of positive divisors of that position. A bulb remains on only
+        // if it is toggled an odd number of times. Divisors generally occur in
+        // distinct pairs, but for perfect squares, the square root pairs with
+        // itself and is counted only once. This gives perfect squares an odd
+        // number of divisors. Therefore, only bulbs at perfect square positions
+        // remain on. The number of perfect squares less than or equal to n is
+        // floor of the square root of n, giving us O(1) time and O(1) space
+        // complexity.
+
         return sqrt(n);
-        // find the largest perfect square less than or equal to n
+
+        // Time Complexity — O(1)
+        // - The sqrt() operation is treated as a constant-time operation for
+        // fixed-size integers.
+        // - No loops or recursion are involved.
+
+        // Space Complexity — O(1)
+        // - No additional data structures or dynamically allocated memory are
+        // required.
+        // - Memory usage remains constant regardless of the input size.
     }
 };
 
