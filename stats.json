@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 92,
-    "medium": 51,
+    "medium": 52,
     "hard": 3,
     "unknown": 57,
-    "solved": 203,
+    "solved": 204,
     "shas": {
       "README.md": {
-        "": "0544ad3324d4a0ac2116143d6fd12f87badd1661"
+        "": "3c919de4b815a32c2c9166f2406d31e4b479bde7"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -143,6 +143,11 @@
         "0268-missing-number.cpp": "c39c9690b7d7461c3fadd2abb7ebda1ae74d9eb6",
         "README.md": "0785edd022e2099f0ec9a288c9fc10e56e866629",
         "difficulty": "easy"
+      },
+      "0319-bulb-switcher": {
+        "0319-bulb-switcher.cpp": "be06209c2f808122da4a1d5a88da601104eee318",
+        "README.md": "05b7faa39c3e4ece6546fd17b4506ef9f1ec8965",
+        "difficulty": "medium"
       },
       "0342-power-of-four": {
         "0342-power-of-four.cpp": "6c1b8f7d68b6496373a4f5bae507c861d3aae690",
@@ -556,7 +561,7 @@
         "difficulty": "medium"
       },
       "2262-total-appeal-of-a-string": {
-        "2262-total-appeal-of-a-string.cpp": "0de47dfe32d3073e751ce394a5da7b76334981df",
+        "2262-total-appeal-of-a-string.cpp": "575bd15942a52f8d08172a3053f50f35664a94a5",
         "README.md": "7e6a6e7eb84a13492aae7275d53d1edc97959dac",
         "difficulty": "hard"
       },
