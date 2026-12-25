@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 92,
-    "medium": 52,
+    "medium": 53,
     "hard": 3,
     "unknown": 57,
-    "solved": 204,
+    "solved": 205,
     "shas": {
       "README.md": {
-        "": "3c919de4b815a32c2c9166f2406d31e4b479bde7"
+        "": "b01bcdb192dcd880c60f196a9bbcdfb1cd115b77"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -145,7 +145,7 @@
         "difficulty": "easy"
       },
       "0319-bulb-switcher": {
-        "0319-bulb-switcher.cpp": "be06209c2f808122da4a1d5a88da601104eee318",
+        "0319-bulb-switcher.cpp": "27d10bb36511bfcadd925c11e6298a58c8c6ddc7",
         "README.md": "05b7faa39c3e4ece6546fd17b4506ef9f1ec8965",
         "difficulty": "medium"
       },
@@ -223,6 +223,11 @@
         "0657-robot-return-to-origin.cpp": "70196deb6cb8a6de073e1baca90baf6d24f505d9",
         "README.md": "53cfadbea561161db5812bf382b6b203a0a16b38",
         "difficulty": "easy"
+      },
+      "0672-bulb-switcher-ii": {
+        "0672-bulb-switcher-ii.cpp": "43ebc607590e128ea3710ce8a3b3c8bb7e0f9fbb",
+        "README.md": "aa21c2438ca663bf1787a6529cc682c4e5796604",
+        "difficulty": "medium"
       },
       "0724-find-pivot-index": {
         "0724-find-pivot-index.cpp": "951518517048fd51139b3cfc6000544218c99d43",
