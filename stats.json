@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 92,
+    "easy": 93,
     "medium": 53,
     "hard": 3,
     "unknown": 57,
-    "solved": 205,
+    "solved": 206,
     "shas": {
       "README.md": {
-        "": "b01bcdb192dcd880c60f196a9bbcdfb1cd115b77"
+        "": "5cac3fb0db32b08ff7a8032d58da925305cd9b32"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -225,7 +225,7 @@
         "difficulty": "easy"
       },
       "0672-bulb-switcher-ii": {
-        "0672-bulb-switcher-ii.cpp": "43ebc607590e128ea3710ce8a3b3c8bb7e0f9fbb",
+        "0672-bulb-switcher-ii.cpp": "a81955fed316383724375eb7407cebe0a0546e8b",
         "README.md": "aa21c2438ca663bf1787a6529cc682c4e5796604",
         "difficulty": "medium"
       },
@@ -849,6 +849,11 @@
         "README.md": "fcd8d1398042a0ed0b4b2cd5e0c0babdc673134c",
         "ransom-note.cpp": "d56d1c20c20a01347c40678e581548ee861b3d69",
         "difficulty": "unknown"
+      },
+      "3842-toggle-light-bulbs": {
+        "3842-toggle-light-bulbs.cpp": "a9baa176de5e93d338842aab270503c408b21947",
+        "README.md": "4113fd24628b2e51604886d04d7e3e7d07520e24",
+        "difficulty": "easy"
       },
       "3863-minimum-operations-to-sort-a-string": {
         "3863-minimum-operations-to-sort-a-string.cpp": "793265d14fe988afb02a9e4a5a8dca4370cba462",
