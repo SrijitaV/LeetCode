@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 93,
+    "easy": 94,
     "medium": 53,
     "hard": 3,
     "unknown": 57,
-    "solved": 206,
+    "solved": 207,
     "shas": {
       "README.md": {
-        "": "5cac3fb0db32b08ff7a8032d58da925305cd9b32"
+        "": "c6967afacc3e6e2e3e4b84ae228b9668dff7a359"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -851,7 +851,7 @@
         "difficulty": "unknown"
       },
       "3842-toggle-light-bulbs": {
-        "3842-toggle-light-bulbs.cpp": "a9baa176de5e93d338842aab270503c408b21947",
+        "3842-toggle-light-bulbs.cpp": "5cc498762c18bcb324477c3453c4a08d0ba4429e",
         "README.md": "4113fd24628b2e51604886d04d7e3e7d07520e24",
         "difficulty": "easy"
       },
@@ -889,6 +889,11 @@
       "3884-first-matching-character-from-both-ends": {
         "3884-first-matching-character-from-both-ends.cpp": "de117212df7ee6efd09ca79d05aa3b40cce9cc0e",
         "README.md": "9e9a785ad9fb301a9eda5894c3851aabab29db15",
+        "difficulty": "easy"
+      },
+      "3894-traffic-signal-color": {
+        "3894-traffic-signal-color.cpp": "eebfb227232e184ce376e1fb39f78617868b0bea",
+        "README.md": "35143c232b8438ec48fde712bbde3cc5092b84a1",
         "difficulty": "easy"
       },
       "3903-smallest-stable-index-i": {
