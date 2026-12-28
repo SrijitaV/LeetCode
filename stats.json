@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 96,
-    "medium": 54,
+    "medium": 55,
     "hard": 3,
     "unknown": 57,
-    "solved": 210,
+    "solved": 211,
     "shas": {
       "README.md": {
-        "": "8597cc2085470bf5753ebeb0520e945b8d37610f"
+        "": "2fd53a826ab2ac8bb7032828f9f81d9401e1d30b"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -460,6 +460,11 @@
         "majority-element.cpp": "d40623abcfcd6b2f226e14b89312a510b65f75cf",
         "difficulty": "unknown"
       },
+      "1749-maximum-absolute-sum-of-any-subarray": {
+        "1749-maximum-absolute-sum-of-any-subarray.cpp": "8b81b47d1cdfd775daecd7f867fe71439e6aa5ac",
+        "README.md": "885f671528c74ef60f9b74c3776d04ba87bdad05",
+        "difficulty": "medium"
+      },
       "175-combine-two-tables": {
         "README.md": "b03bb8e903354b7cd50b67e9b6c4e98a043163a7",
         "combine-two-tables.sql": "c946f1ae634042219429470b3be3e5aad350135f",
@@ -476,7 +481,7 @@
         "difficulty": "unknown"
       },
       "1800-maximum-ascending-subarray-sum": {
-        "1800-maximum-ascending-subarray-sum.cpp": "9b314deb4c647b822fdc98a5ac29cf4678846431",
+        "1800-maximum-ascending-subarray-sum.cpp": "ba0efced3f5492a3f77ddf9ca9221788f2acabae",
         "README.md": "569f931f16e0431b8701e5cf6fe9d0aeb22dc864",
         "difficulty": "easy"
       },
