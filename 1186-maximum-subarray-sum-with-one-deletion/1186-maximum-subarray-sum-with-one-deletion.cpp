@@ -24,12 +24,12 @@ public:
             //           toh current element ko add kardo
             one_delete = max(no_delete, one_delete + arr[i]);
 
-// CASE 2: Koi element delete nahi karna (Normal Kadane)
+            // CASE 2: Koi element delete nahi karna (Normal Kadane)
             // Option 1: Current element se naya subarray start karo
             // Option 2: Previous subarray ko extend karo
             no_delete = max(arr[i], no_delete + arr[i]);
 
-// Deletion optional hai, isliye dono cases ka
+            // Deletion optional hai, isliye dono cases ka
             // maximum lekar final answer update karo
             ans = max(ans, max(no_delete, one_delete));
 
@@ -47,7 +47,7 @@ public:
         return ans;
 
         // Time Complexity: O(n)
-// Space Complexity: O(1)
+        // Space Complexity: O(1)
     }
 };
 
