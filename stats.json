@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 94,
-    "medium": 53,
+    "medium": 54,
     "hard": 3,
     "unknown": 57,
-    "solved": 207,
+    "solved": 208,
     "shas": {
       "README.md": {
-        "": "c6967afacc3e6e2e3e4b84ae228b9668dff7a359"
+        "": "fe90dd0848db50406437a66c98045ada4946e29b"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -314,6 +314,11 @@
         "README.md": "3c5359a72dc42207f3651633eb3726724dff817d",
         "pascals-triangle.cpp": "fbbeedf9a222986c16dceeb5662d895c504fbd1c",
         "difficulty": "unknown"
+      },
+      "1186-maximum-subarray-sum-with-one-deletion": {
+        "1186-maximum-subarray-sum-with-one-deletion.cpp": "1c80664174195aea52fe59e05c0642a1b4eb778a",
+        "README.md": "c1b7c31e7331cd93ec3eaa8398fd54e3f6a8eb13",
+        "difficulty": "medium"
       },
       "1201-ugly-number-iii": {
         "1201-ugly-number-iii.cpp": "f2f4a288820b8f7aaaf2799839d8f69c989cb97a",
@@ -892,7 +897,7 @@
         "difficulty": "easy"
       },
       "3894-traffic-signal-color": {
-        "3894-traffic-signal-color.cpp": "eebfb227232e184ce376e1fb39f78617868b0bea",
+        "3894-traffic-signal-color.cpp": "b2c2724bd872f5f44819606536a0584b5e568474",
         "README.md": "35143c232b8438ec48fde712bbde3cc5092b84a1",
         "difficulty": "easy"
       },
