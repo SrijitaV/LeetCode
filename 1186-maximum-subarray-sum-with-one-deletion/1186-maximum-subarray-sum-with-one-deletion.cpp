@@ -2,19 +2,52 @@ class Solution {
 public:
     int maximumSum(vector<int>& arr) {
 
+        // Bina koi element delete kiye maximum subarray sum
         int no_delete = arr[0];
+
+        // Ek element delete karne ke baad maximum subarray sum
+        // Initially first element ko delete maan kar 0 rakha hai.
+        // Final answer, arr[0] se initialize kiya hai
+        // Kyunki empty subarray allowed nahi hai
         int one_delete = 0;
+
+        // This ensures that all-negative arrays and single-element arrays are
+        // handled correctly.
         int ans = arr[0];
 
         for (int i = 1; i < arr.size(); i++) {
+
+            // CASE 1: Ek element delete karna hai
+            // Option 1: Current element delete kardo,
+            //           toh previous noDelete sum hi rahega
+            // Option 2: Pehle hi koi element delete kar chuke hain,
+            //           toh current element ko add kardo
             one_delete = max(no_delete, one_delete + arr[i]);
 
+// CASE 2: Koi element delete nahi karna (Normal Kadane)
+            // Option 1: Current element se naya subarray start karo
+            // Option 2: Previous subarray ko extend karo
             no_delete = max(arr[i], no_delete + arr[i]);
 
+// Deletion optional hai, isliye dono cases ka
+            // maximum lekar final answer update karo
             ans = max(ans, max(no_delete, one_delete));
+
+            // Why are we updating oneDelete before noDelete?
+
+            // While calculating oneDelete, we need the previous iteration's
+            // noDelete value.
+
+            // If we update noDelete first, we might accidentally include the
+            // current element even when we intend to delete it.
+
+            // Alternatively, you can use a temporary variable to make i
         }
 
         return ans;
+
+        // Time Complexity: O(n)
+// Space Complexity: O(1)
     }
 };
 
