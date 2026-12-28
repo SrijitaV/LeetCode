@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 96,
-    "medium": 55,
+    "medium": 56,
     "hard": 3,
     "unknown": 57,
-    "solved": 211,
+    "solved": 212,
     "shas": {
       "README.md": {
-        "": "2fd53a826ab2ac8bb7032828f9f81d9401e1d30b"
+        "": "6ccdfa207294f0bd21466ef9c95bb4ab6d694cc1"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -103,6 +103,11 @@
         "0136-single-number.cpp": "4004a1ebf6fdb83a9f74317f490fb9bec183bbc8",
         "README.md": "c840b1bbf203049a2ff97fec374a94d5ec0cd1cb",
         "difficulty": "easy"
+      },
+      "0152-maximum-product-subarray": {
+        "0152-maximum-product-subarray.cpp": "6ff3dfe855b6522d956403c3205bc9d05dd99dce",
+        "README.md": "6e373beeed129ed05730ce2ba4ca5dbb79aeab77",
+        "difficulty": "medium"
       },
       "0167-two-sum-ii-input-array-is-sorted": {
         "0167-two-sum-ii-input-array-is-sorted.cpp": "f632771c6b92bc5bafd13c9b0f6b6503357ae113",
