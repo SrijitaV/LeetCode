@@ -462,6 +462,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SrijitaV/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1389-create-target-array-in-the-given-order](https://github.com/SrijitaV/LeetCode/tree/main/1389-create-target-array-in-the-given-order/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1800-maximum-ascending-subarray-sum](https://github.com/SrijitaV/LeetCode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrijitaV/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/SrijitaV/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SrijitaV/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
