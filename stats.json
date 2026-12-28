@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 95,
+    "easy": 96,
     "medium": 54,
     "hard": 3,
     "unknown": 57,
-    "solved": 209,
+    "solved": 210,
     "shas": {
       "README.md": {
-        "": "a3201b8bfbbbe347bdcd6180d0d2f2787c7741ca"
+        "": "8597cc2085470bf5753ebeb0520e945b8d37610f"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -474,6 +474,11 @@
         "README.md": "66b3165883079f717c77a472377d349ede2b9d30",
         "richest-customer-wealth.cpp": "ef495aabfdb1b8ced147767d7830b5c400879e8d",
         "difficulty": "unknown"
+      },
+      "1800-maximum-ascending-subarray-sum": {
+        "1800-maximum-ascending-subarray-sum.cpp": "9b314deb4c647b822fdc98a5ac29cf4678846431",
+        "README.md": "569f931f16e0431b8701e5cf6fe9d0aeb22dc864",
+        "difficulty": "easy"
       },
       "1844-replace-all-digits-with-characters": {
         "1844-replace-all-digits-with-characters.cpp": "aa353386d09426f9b34079e3e29acd41ebc46548",
