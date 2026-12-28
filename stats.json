@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 94,
+    "easy": 95,
     "medium": 54,
     "hard": 3,
     "unknown": 57,
-    "solved": 208,
+    "solved": 209,
     "shas": {
       "README.md": {
-        "": "fe90dd0848db50406437a66c98045ada4946e29b"
+        "": "a3201b8bfbbbe347bdcd6180d0d2f2787c7741ca"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -87,6 +87,11 @@
       "0118-pascals-triangle": {
         "0118-pascals-triangle.cpp": "fbbeedf9a222986c16dceeb5662d895c504fbd1c",
         "README.md": "dc5f7dc5e70d8fd374c01febc7cb269f211875fd",
+        "difficulty": "easy"
+      },
+      "0121-best-time-to-buy-and-sell-stock": {
+        "0121-best-time-to-buy-and-sell-stock.cpp": "66066baf5abea1ca99841e3196f7f63a2a1ac3ce",
+        "README.md": "5a5616d53babd2dbe274dc6223560ac678a30515",
         "difficulty": "easy"
       },
       "0125-valid-palindrome": {
@@ -316,7 +321,7 @@
         "difficulty": "unknown"
       },
       "1186-maximum-subarray-sum-with-one-deletion": {
-        "1186-maximum-subarray-sum-with-one-deletion.cpp": "1c80664174195aea52fe59e05c0642a1b4eb778a",
+        "1186-maximum-subarray-sum-with-one-deletion.cpp": "a0694f085c9df6d4feb991ca2e77a8beb2e273e0",
         "README.md": "c1b7c31e7331cd93ec3eaa8398fd54e3f6a8eb13",
         "difficulty": "medium"
       },
