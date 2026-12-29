@@ -47,7 +47,14 @@ Approach 1 — Frequency Array (My Initial Approach)
 required.
 8. Return the resulting binary string.
 Time Complexity: O(2ⁿ)
+    Time Complexity: O(2ⁿ + n²) ≈ O(2ⁿ)
+    Reason: Initialising the frequency array takes O(2ⁿ)
+    and converting n binary strings takes O(n²).
 Space Complexity: O(2ⁿ)
+
+// Approach 1
+// Key Observation: There are 2ⁿ possible binary strings of length n.
+
 */
 
 /*
@@ -64,5 +71,29 @@ frequency. Ignore values greater than n.
 required.
 8. Return the resulting binary string.
 Time Complexity: O(n²)
+    Reason: Converting each binary string of length n
+    into its decimal equivalent takes O(n) time.
 Space Complexity: O(n)
+
+// Approach 2
+// Key Observation: Among n + 1 possible values and n given
+// numbers, at least one value must be missing.
+*/
+
+/*
+Approach 3 — Cantor’s Diagonalization (Flipping Idea)
+1. Initialise an empty string ans to store the answer.
+2. Consider the given binary strings as an n × n matrix.
+3. Traverse the diagonal elements using nums[i][i].
+4. If the diagonal character is '0', append '1' to ans.
+5. Otherwise, append '0' to ans.
+6. This ensures that the answer differs from every ith string at its ith position.
+7. Return the resulting binary string.
+Time Complexity: O(n)
+Space Complexity: O(n)
+Auxiliary Space Complexity: O(1), excluding the output string.
+
+// Approach 3
+// Key Observation: Two strings need to differ at only one
+// position to be considered different.
 */
