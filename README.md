@@ -466,6 +466,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/SrijitaV/LeetCode/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1800-maximum-ascending-subarray-sum](https://github.com/SrijitaV/LeetCode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrijitaV/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/SrijitaV/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SrijitaV/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/SrijitaV/LeetCode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
@@ -588,6 +589,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SrijitaV/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SrijitaV/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrijitaV/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SrijitaV/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrijitaV/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -666,6 +668,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1331-rank-transform-of-an-array](https://github.com/SrijitaV/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SrijitaV/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SrijitaV/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -856,6 +859,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0040-combination-sum-ii](https://github.com/SrijitaV/LeetCode/tree/main/0040-combination-sum-ii/) | Medium |
+| [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
