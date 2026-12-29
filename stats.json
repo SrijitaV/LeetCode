@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 96,
-    "medium": 56,
+    "medium": 57,
     "hard": 3,
     "unknown": 57,
-    "solved": 212,
+    "solved": 213,
     "shas": {
       "README.md": {
-        "": "6ccdfa207294f0bd21466ef9c95bb4ab6d694cc1"
+        "": "6a7f42181a98439669528a51ce244f08a873e911"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -105,7 +105,7 @@
         "difficulty": "easy"
       },
       "0152-maximum-product-subarray": {
-        "0152-maximum-product-subarray.cpp": "6ff3dfe855b6522d956403c3205bc9d05dd99dce",
+        "0152-maximum-product-subarray.cpp": "61e2df8d07c6be0309c05ae5d8c1c72d6dc939b1",
         "README.md": "6e373beeed129ed05730ce2ba4ca5dbb79aeab77",
         "difficulty": "medium"
       },
@@ -514,6 +514,11 @@
         "1961-check-if-string-is-a-prefix-of-array.cpp": "5b4ba71833b2eb1334c6c3227bbf64d831ad9116",
         "README.md": "e4fcf58355fc060d6177f3c106ffccfb2f2861a2",
         "difficulty": "easy"
+      },
+      "1980-find-unique-binary-string": {
+        "1980-find-unique-binary-string.cpp": "b7e9c1545f25862a2ad242bf4d9ae9b1612e2650",
+        "README.md": "da4ab1cc054472db678b7ba5e23f8d27cf11e968",
+        "difficulty": "medium"
       },
       "1991-find-the-middle-index-in-array": {
         "1991-find-the-middle-index-in-array.cpp": "911cf7759dc85f0e0ace3d210e297211a8871837",
