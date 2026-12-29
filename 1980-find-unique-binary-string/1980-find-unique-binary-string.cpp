@@ -1,7 +1,7 @@
 class Solution {
 public:
     string findDifferentBinaryString(vector<string>& nums) {
-        
+
         // Initialize an empty string to store the answer
         string ans = "";
 
@@ -20,6 +20,18 @@ public:
 
         // Return the binary string that differs from every given string
         return ans;
+
+        // Time Complexity: O(n)
+        // The loop runs n times, accessing and flipping one diagonal
+        // character in each iteration.
+        // Appending a character using += takes amortised O(1) time.
+        // Therefore, total time complexity is O(n).
+
+        // Space Complexity: O(n)
+        // The answer string stores n characters.
+
+        // Auxiliary Space Complexity: O(1)
+        // No additional data structure is used apart from the output string.
     }
 };
 
@@ -36,4 +48,21 @@ required.
 8. Return the resulting binary string.
 Time Complexity: O(2ⁿ)
 Space Complexity: O(2ⁿ)
+*/
+
+/*
+Approach 2 — Optimised Frequency Array (Pigeonhole Principle)
+1. Find the length n of the first binary string in nums.
+2. Since there are only n strings, at least one number in the range [0, n] is
+guaranteed to be missing.
+3. Create a frequency array of size n + 1 and initialise all elements to 0.
+4. Traverse nums and convert each binary string into its decimal equivalent.
+5. If the decimal value is less than or equal to n, increment its corresponding
+frequency. Ignore values greater than n.
+6. Traverse the frequency array and find the first index having frequency 0.
+7. Convert that index into a binary string of length n, adding leading zeros if
+required.
+8. Return the resulting binary string.
+Time Complexity: O(n²)
+Space Complexity: O(n)
 */
