@@ -1,13 +1,13 @@
 {
   "leetcode": {
     "easy": 96,
-    "medium": 57,
+    "medium": 58,
     "hard": 3,
     "unknown": 57,
-    "solved": 213,
+    "solved": 214,
     "shas": {
       "README.md": {
-        "": "6a7f42181a98439669528a51ce244f08a873e911"
+        "": "bb0378f2ea14f89b8656a02c228ae8f4109fd0ab"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -264,6 +264,11 @@
         "README.md": "26c322e0eb58aff48baaa6278f469bb7c6a2c150",
         "difficulty": "easy"
       },
+      "0918-maximum-sum-circular-subarray": {
+        "0918-maximum-sum-circular-subarray.cpp": "d675fc9ce92d94ba15ffafa961b4e59e2d01d5a1",
+        "README.md": "5204d4d38f1f4770b50d404d9dd713254ffc5408",
+        "difficulty": "medium"
+      },
       "0921-minimum-add-to-make-parentheses-valid": {
         "0921-minimum-add-to-make-parentheses-valid.cpp": "4c17029c79e36f638f82ba53d0183955cc126b2d",
         "README.md": "3ddfb0a5bd7c3c91a302a7e35d80b18383dc62aa",
@@ -516,7 +521,7 @@
         "difficulty": "easy"
       },
       "1980-find-unique-binary-string": {
-        "1980-find-unique-binary-string.cpp": "b7e9c1545f25862a2ad242bf4d9ae9b1612e2650",
+        "1980-find-unique-binary-string.cpp": "004628faab1578477709061ebf8cc3e417606174",
         "README.md": "da4ab1cc054472db678b7ba5e23f8d27cf11e968",
         "difficulty": "medium"
       },
