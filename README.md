@@ -531,6 +531,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SrijitaV/LeetCode/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/SrijitaV/LeetCode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1323-maximum-69-number](https://github.com/SrijitaV/LeetCode/tree/main/1323-maximum-69-number/) | Easy |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2235-add-two-integers](https://github.com/SrijitaV/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 | [2409-count-days-spent-together](https://github.com/SrijitaV/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2469-convert-the-temperature](https://github.com/SrijitaV/LeetCode/tree/main/2469-convert-the-temperature/) | Easy |
@@ -736,6 +737,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [0342-power-of-four](https://github.com/SrijitaV/LeetCode/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/SrijitaV/LeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/SrijitaV/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/SrijitaV/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/SrijitaV/LeetCode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Counting Sort
