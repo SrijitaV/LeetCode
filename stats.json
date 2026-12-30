@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 96,
+    "easy": 97,
     "medium": 58,
     "hard": 3,
     "unknown": 57,
-    "solved": 214,
+    "solved": 215,
     "shas": {
       "README.md": {
-        "": "bb0378f2ea14f89b8656a02c228ae8f4109fd0ab"
+        "": "7857caf3fbde3fd5ef85df2e380985c3f63f7d9a"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -265,7 +265,7 @@
         "difficulty": "easy"
       },
       "0918-maximum-sum-circular-subarray": {
-        "0918-maximum-sum-circular-subarray.cpp": "d675fc9ce92d94ba15ffafa961b4e59e2d01d5a1",
+        "0918-maximum-sum-circular-subarray.cpp": "c45604612fd18757f87acfb049295190b095bbf3",
         "README.md": "5204d4d38f1f4770b50d404d9dd713254ffc5408",
         "difficulty": "medium"
       },
@@ -544,6 +544,11 @@
         "README.md": "f27eb3200f776f198c887eb060c8d519680d67ef",
         "build-array-from-permutation.cpp": "471d0cd47a21185ff85d04a6803de3c4b06a6c4d",
         "difficulty": "unknown"
+      },
+      "2053-kth-distinct-string-in-an-array": {
+        "2053-kth-distinct-string-in-an-array.cpp": "88daa028c984d33cd957d128db9a10af805441c0",
+        "README.md": "23b1ed32dd3cac72a16b80e8c012ef6337c535aa",
+        "difficulty": "easy"
       },
       "2058-concatenation-of-array": {
         "README.md": "ccd742fe03d833f6e529d27f0eccacefef2ca555",
