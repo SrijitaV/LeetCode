@@ -43,3 +43,41 @@ public:
         // Total = O(n) + O(1) = O(n)
     }
 };
+
+/*
+    optimized solution 
+
+        for (int i = 0; i < arr.size(); i++) {
+            int count = 0;
+
+            // Current string ki frequency check karo
+            for (int j = 0; j < arr.size(); j++) {
+                if (arr[i] == arr[j]) {
+                    count++;
+                }
+
+                // Duplicate milte hi loop break karo
+                if (count > 1) {
+                    break;
+                }
+            }
+
+            // Agar string distinct hai toh k decrement karo
+            if (count == 1) {
+                k--;
+
+                if (k == 0) {
+                    return arr[i];
+                }
+            }
+        }
+
+        return "";
+
+        Time Complexity: 
+        - Nested loops
+        - O(n²)
+
+        Auxiliary Space
+		- O(1)
+*/
