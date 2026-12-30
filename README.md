@@ -471,6 +471,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1991-find-the-middle-index-in-array](https://github.com/SrijitaV/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/SrijitaV/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/SrijitaV/LeetCode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SrijitaV/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/SrijitaV/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2255-count-prefixes-of-a-given-string](https://github.com/SrijitaV/LeetCode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
@@ -592,6 +593,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1844-replace-all-digits-with-characters](https://github.com/SrijitaV/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrijitaV/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SrijitaV/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrijitaV/LeetCode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -671,6 +673,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1357-apply-discount-every-n-orders](https://github.com/SrijitaV/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/SrijitaV/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -741,6 +744,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [0347-top-k-frequent-elements](https://github.com/SrijitaV/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/SrijitaV/LeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [1051-height-checker](https://github.com/SrijitaV/LeetCode/tree/main/1051-height-checker/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3046-split-the-array](https://github.com/SrijitaV/LeetCode/tree/main/3046-split-the-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrijitaV/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bubble Sort
