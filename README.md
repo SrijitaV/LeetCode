@@ -474,6 +474,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/SrijitaV/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/SrijitaV/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2210-count-hills-and-valleys-in-an-array/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/SrijitaV/LeetCode/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/SrijitaV/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
