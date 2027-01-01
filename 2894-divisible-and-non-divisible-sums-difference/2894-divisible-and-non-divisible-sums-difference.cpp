@@ -1,3 +1,5 @@
+// --------------- optimized code -------------------------
+
 class Solution {
 public:
     int differenceOfSums(int n, int m) {
@@ -25,6 +27,7 @@ public:
     }
 };
 
+// --------------------- my code -----------------------------
 
 // class Solution {
 // public:
