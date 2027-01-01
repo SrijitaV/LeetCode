@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 99,
+    "easy": 100,
     "medium": 58,
     "hard": 3,
-    "unknown": 57,
+    "unknown": 56,
     "solved": 217,
     "shas": {
       "README.md": {
-        "": "54f1945c095b8f44fd7df1c618ee9ee9f16d4656"
+        "": "3806983e74754e04c98b092edcc6ab762e602626"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -152,6 +152,11 @@
       "0268-missing-number": {
         "0268-missing-number.cpp": "c39c9690b7d7461c3fadd2abb7ebda1ae74d9eb6",
         "README.md": "0785edd022e2099f0ec9a288c9fc10e56e866629",
+        "difficulty": "easy"
+      },
+      "0278-first-bad-version": {
+        "0278-first-bad-version.cpp": "ab0a5205806008799560b28b062d208e42e67cc9",
+        "README.md": "ff7179521dfa27b27ac1014f3d7fa36623b28066",
         "difficulty": "easy"
       },
       "0319-bulb-switcher": {
@@ -591,7 +596,7 @@
         "difficulty": "unknown"
       },
       "2210-count-hills-and-valleys-in-an-array": {
-        "2210-count-hills-and-valleys-in-an-array.cpp": "8f5e53320b5edfbeab619b91867b97d171098be1",
+        "2210-count-hills-and-valleys-in-an-array.cpp": "08c745ca57d2b7609d97320817588709f95d878f",
         "README.md": "450da7da04923d64c533f7b275fc57b6fc97daf8",
         "difficulty": "easy"
       },
