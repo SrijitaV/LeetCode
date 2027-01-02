@@ -61,5 +61,68 @@ public:
 
 /*
 appraoh - vector + sorting 
+    int secondHighest(string s) {
+        vector<int> num;
 
+        // Saare digits extract karke vector mein store karenge
+        for (char ch : s) {
+            if (ch >= '0' && ch <= '9') {
+                num.push_back(ch - '0');
+            }
+        }
+
+        // Ascending order mein sort karenge
+        sort(num.begin(), num.end());
+
+        int n = num.size();
+
+        // Agar 2 se kam digits hain
+        if (n < 2) return -1;
+
+        // Peeche se traverse karke largest se
+        // chhota pehla element find karenge
+        for (int i = n - 2; i >= 0; i--) {
+            if (num[i] != num[n - 1]) {
+                return num[i];
+            }
+        }
+
+        return -1;
+    }
+*/
+
+/*
+approach - frequency array / hashing 
+    int secondHighest(string s) {
+
+        // Har digit ki frequency store karenge
+        int freq[10] = {0};
+
+        // String ko traverse karenge
+        for (char ch : s) {
+            if (ch >= '0' && ch <= '9') {
+
+                // Corresponding digit ki frequency badhayenge
+                freq[ch - '0']++;
+            }
+        }
+
+        int count = 0;
+
+        // Largest digit se smallest ki taraf traverse karenge
+        for (int i = 9; i >= 0; i--) {
+
+            // Agar digit string mein present hai
+            if (freq[i] > 0) {
+                count++;
+            }
+
+            // Second distinct largest digit mil gaya
+            if (count == 2) {
+                return i;
+            }
+        }
+
+        return -1;
+    }
 */
