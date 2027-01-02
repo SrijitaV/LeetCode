@@ -593,6 +593,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SrijitaV/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/SrijitaV/LeetCode/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SrijitaV/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/SrijitaV/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/SrijitaV/LeetCode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrijitaV/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
@@ -676,6 +677,7 @@ The priority is **pattern recognition and problem-solving ability**, not simply 
 | [1331-rank-transform-of-an-array](https://github.com/SrijitaV/LeetCode/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/SrijitaV/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/SrijitaV/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/SrijitaV/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/SrijitaV/LeetCode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SrijitaV/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/SrijitaV/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
