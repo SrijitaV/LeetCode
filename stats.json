@@ -1,13 +1,13 @@
 {
   "leetcode": {
-    "easy": 101,
+    "easy": 102,
     "medium": 58,
     "hard": 3,
     "unknown": 56,
-    "solved": 218,
+    "solved": 219,
     "shas": {
       "README.md": {
-        "": "d33f1551104f9a144589ca0124001ac432f02745"
+        "": "90281e9cc59178e9e6bac688bad351963d6b7998"
       },
       "0001-two-sum": {
         "0001-two-sum.cpp": "94d8832747af8e052bce692b62ef8b97a3d000b1",
@@ -500,6 +500,11 @@
         "richest-customer-wealth.cpp": "ef495aabfdb1b8ced147767d7830b5c400879e8d",
         "difficulty": "unknown"
       },
+      "1796-second-largest-digit-in-a-string": {
+        "1796-second-largest-digit-in-a-string.cpp": "b642aa972503e1d5dc64196af7150e6f40a7afa4",
+        "README.md": "8397ebc602bb7883609a06962a8153fc06dbd545",
+        "difficulty": "easy"
+      },
       "1800-maximum-ascending-subarray-sum": {
         "1800-maximum-ascending-subarray-sum.cpp": "ba0efced3f5492a3f77ddf9ca9221788f2acabae",
         "README.md": "569f931f16e0431b8701e5cf6fe9d0aeb22dc864",
@@ -736,7 +741,7 @@
         "difficulty": "easy"
       },
       "2894-divisible-and-non-divisible-sums-difference": {
-        "2894-divisible-and-non-divisible-sums-difference.cpp": "5c565128228389583e09357f4ec3e068b7ebfbfd",
+        "2894-divisible-and-non-divisible-sums-difference.cpp": "d22e2236e08a513eb3523a6b52b85ecf1abfdd3a",
         "README.md": "42ff8e35cb1ba62b71b21709246a34f4b3a345ce",
         "difficulty": "easy"
       },
